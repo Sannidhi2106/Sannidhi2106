@@ -10,8 +10,11 @@ Preparing for opportunities in the software development industry
 
 🛠️ Tech Stack
 Languages: Java, Python, JavaScript, SQL
+
 Frameworks & Tools: Spring Boot, Hibernate, React.js, Git, Maven, FastAPI
+
 Database: MySQL, PostgreSQL
+
 Other Skills: Object-Oriented Programming, Data Structures, Agile Development
 
 
