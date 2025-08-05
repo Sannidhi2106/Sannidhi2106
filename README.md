@@ -9,6 +9,7 @@ Exploring ethical and responsible AI design for real-world use cases
 Preparing for opportunities in the software development industry
 
 🛠️ Tech Stack
+
 Languages: Java, Python, JavaScript, SQL
 
 Frameworks & Tools: Spring Boot, Hibernate, React.js, Git, Maven, FastAPI
