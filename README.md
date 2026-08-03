@@ -18,8 +18,8 @@ Languages: Java, Python, JavaScript, SQL
 
 Frameworks & Tools: Spring Boot, Hibernate, React.js, Git, Maven, FastAPI
 
-Database: MySQL, PostgreSQL
+Database: MySQL, PostgreSQL,MongoDB
 
 Other Skills: Object-Oriented Programming, Data Structures, Agile Development
-
+ Soft Skills :Analytical problem solving ,Good Communication,Team lead, 
 
